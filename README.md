@@ -1,6 +1,6 @@
 <p align="center">
-<img width="1376" height="768" alt="psychopath" src="https://github.com/user-attachments/assets/41afeb9c-a6dc-4a52-9780-36797ab114ac" />
-  
+  <img width="2048" height="768" alt="Psychopath_ Open-Source Phishing Framework" src="https://github.com/user-attachments/assets/70af9a94-775c-486a-a84a-e354a986849e" />
+
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Psychopath_Console-v2.5.0-red?style=for-the-badge&logo=shield" alt="Version">
